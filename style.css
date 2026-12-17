@@ -38,25 +38,25 @@
 .header-left {
   display: flex;
   align-items: center;
-  gap: 24px;
+  gap: 0;
   min-width: 0;
 }
 
 .logo-card {
-  height: 88px;
-  padding: 11px 22px;
-  background-color: #ffffff;
-  border-radius: 14px;
+  width: 376px;
+  height: 92px;
+  padding: 0;
+  background: transparent;
   display: flex;
   align-items: center;
   justify-content: center;
-  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.18);
   flex-shrink: 0;
 }
 
 .logo-card img {
-  height: 64px;
+  height: 84px;
   width: auto;
+  max-width: 100%;
   display: block;
   object-fit: contain;
 }
@@ -73,6 +73,7 @@
   display: flex;
   flex-direction: column;
   gap: 4px;
+  margin-left: 22px;
 }
 
 .header-eyebrow {
